@@ -17,7 +17,7 @@
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.13",
     "daisyui": "5.7.50",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "simple-icons": "16.33.0",
     "tailwindcss": "4.3.5"
   },
