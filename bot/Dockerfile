@@ -50,7 +50,7 @@ FROM node:24.18.0-bookworm-slim@sha256:6f7b03f7c2c8e2e784dcf9295400527b9b1270fd3
 RUN apt-get update \
     && apt-get install --no-install-recommends --only-upgrade -y \
         apt bsdutils libapt-pkg6.0 libc-bin libmount1 libpam-modules libpcre2-8-0 \
-        libsmartcols1 libzstd1 mount perl-base zlib1g \
+        libsmartcols1 libzstd1 login mount passwd perl-base zlib1g \
     && rm -rf /var/lib/apt/lists/* \
     /opt/yarn-* \
     /usr/local/bin/corepack \
